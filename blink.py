@@ -7,12 +7,12 @@ import ssl # Importar a biblioteca SSL é importante
 
 # --- Configurações de Wi-Fi ---
 # ATENÇÃO 1: Coloque seus dados do Wi-Fi
-WIFI_SSID = "CHRISTIAAN NET_2.4"
-WIFI_PASSWORD = "24nu4agq@@"
+WIFI_SSID = "SSID"
+WIFI_PASSWORD = "SENHA"
 
 # --- Configurações do Broker MQTT (HiveMQ Cloud - O SEU) ---
 # Copiado da sua imagem:
-MQTT_BROKER = "9d03e6bac4ce41078aca74b09c28c5ff.s1.eu.hivemq.cloud"
+MQTT_BROKER = "URL DO BROKER"
 MQTT_PORT = 8883 # Copiado da sua imagem (Porta segura TLS)
 MQTT_TOPIC = "pico/dados/temperatura" # Tópico que você quer publicar
 
